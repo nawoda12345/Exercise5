@@ -1,0 +1,14 @@
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/bin/Debug/net8.0/Exercise5
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/bin/Debug/net8.0/Exercise5.deps.json
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/bin/Debug/net8.0/Exercise5.runtimeconfig.json
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/bin/Debug/net8.0/Exercise5.dll
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/bin/Debug/net8.0/Exercise5.pdb
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/obj/Debug/net8.0/Exercise5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/obj/Debug/net8.0/Exercise5.AssemblyInfoInputs.cache
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/obj/Debug/net8.0/Exercise5.AssemblyInfo.cs
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/obj/Debug/net8.0/Exercise5.csproj.CoreCompileInputs.cache
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/obj/Debug/net8.0/Exercise5.dll
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/obj/Debug/net8.0/refint/Exercise5.dll
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/obj/Debug/net8.0/Exercise5.pdb
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/obj/Debug/net8.0/Exercise5.genruntimeconfig.cache
+/Users/heshani/Documents/0. XAMK/Design patterns and object-oriented techniques/Exercise5/obj/Debug/net8.0/ref/Exercise5.dll
